@@ -16,7 +16,8 @@ nextflow run main.nf
 ```
 
 ## Output file will be generated
-{inputName}.pangolin.csv \
+**{inputName}.pangolin.csv** \
+
 
 |taxon|lineage|probability|pangoLEARN_version|status|note|
 |------|------|-----|-----------------------|--------|-----|
@@ -71,7 +72,10 @@ nextflow run main.nf
 |MT582475.1|B.1|1|2021-02-06|passed_qc||
 
 
-## Run second nextflow to combine with database version
+## Run second nextflow script to combine with database version
+
+## Scripts to run
+
 ```
 conda deactivate
 nextflow run pangolin2.nextflow
@@ -79,7 +83,11 @@ nextflow run pangolin2.nextflow
 
 will generate the output files with database information
 
-Pangolin_final_report_{}.csv
+### Output file:
+
+**Pangolin_final_report_{}.csv**
+
+How the output file will look
 
 |taxon|Lineage|probability|pangoLEARN_version|status|note|Most common countries|Earliest date|Number designated|Number assigned|Description||
 |------|------|-----|-----------------------|--------|-----|----|----|----|---|----|-----|
