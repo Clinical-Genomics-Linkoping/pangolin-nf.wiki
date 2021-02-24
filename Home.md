@@ -76,7 +76,7 @@ nextflow run main.nf
 
 ## Scripts to run
 
-To run the script, first please modify the path of your output result directory
+**To run the script, please modify the path of your output result directory**
 
 ```
 conda deactivate
