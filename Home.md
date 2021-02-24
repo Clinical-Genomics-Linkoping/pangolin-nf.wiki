@@ -4,7 +4,12 @@ Welcome to the pangolin-nf wiki!
 Sample input file - single file with multiple FASTA sequences, saved as .fasta or .fa format
 
 ## Run script
-### Step1: load/install conda and nextflow 
+
+### Step1: load modules/install conda and nextflow 
+
+For conda installation, please visit [conda installation](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) \
+For NextFlow installation, please visit [nextflow installation](https://www.nextflow.io/docs/latest/getstarted.html)
+
 ```
 module load nextflow-20.10.0
 ```
