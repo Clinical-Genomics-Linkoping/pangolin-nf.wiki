@@ -76,6 +76,8 @@ nextflow run main.nf
 
 ## Scripts to run
 
+To run the script, first please modify the path of your output result directory
+
 ```
 conda deactivate
 nextflow run pangolin2.nextflow
